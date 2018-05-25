@@ -6,7 +6,7 @@
 
 ## [Mechanics Overview](https://github.com/necronwarrior/AlgorithmsProject/wiki/Mechanics-Overview)
 
-### * [Using the Task List Mechanic](https://github.com/necronwarrior/AlgorithmsProject/wiki/Using-the-Task-List-Mechanic)
+### [Using the Task List Mechanic](https://github.com/necronwarrior/AlgorithmsProject/wiki/Using-the-Task-List-Mechanic)
 1. [BP_TaskList](https://github.com/necronwarrior/AlgorithmsProject/wiki/BP_TaskList)
 2. [BP_TaskListWidget]
 3. [BP_ObjectWithTaskList]
