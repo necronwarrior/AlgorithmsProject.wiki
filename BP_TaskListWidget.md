@@ -1,4 +1,3 @@
-This
 
 ![](https://imgur.com/HudQG7M.png)
 
