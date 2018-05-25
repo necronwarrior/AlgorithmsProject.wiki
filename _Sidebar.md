@@ -1,12 +1,12 @@
-# [Home](https://github.com/necronwarrior/AlgorithmsProject/wiki)
+## [Home](https://github.com/necronwarrior/AlgorithmsProject/wiki)
 
-# [Github Desktop How-to](https://github.com/necronwarrior/AlgorithmsProject/wiki/GitHub-Desktop-How-To)
+## [Github Desktop How-to](https://github.com/necronwarrior/AlgorithmsProject/wiki/GitHub-Desktop-How-To)
 
-# [Style-Guide](https://github.com/necronwarrior/AlgorithmsProject/wiki/Style-Guide)
+## [Style-Guide](https://github.com/necronwarrior/AlgorithmsProject/wiki/Style-Guide)
 
-# [Mechanics Overview](https://github.com/necronwarrior/AlgorithmsProject/wiki/Mechanics-Overview)
+## [Mechanics Overview](https://github.com/necronwarrior/AlgorithmsProject/wiki/Mechanics-Overview)
 
-## * [Using the Task List Mechanic](https://github.com/necronwarrior/AlgorithmsProject/wiki/Using-the-Task-List-Mechanic)
+### * [Using the Task List Mechanic](https://github.com/necronwarrior/AlgorithmsProject/wiki/Using-the-Task-List-Mechanic)
 1. [BP_TaskList](https://github.com/necronwarrior/AlgorithmsProject/wiki/BP_TaskList)
 2. [BP_TaskListWidget]
 3. [BP_ObjectWithTaskList]
