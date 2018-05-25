@@ -1,4 +1,4 @@
-[Home](https://github.com/necronwarrior/AlgorithmsProject/wiki)
+[Home](https://github.com/necronwarrior/AlgorithmsProject/wiki) /n
 [Github Desktop How-to](https://github.com/necronwarrior/AlgorithmsProject/wiki/GitHub-Desktop-How-To)
 [Style-Guide](https://github.com/necronwarrior/AlgorithmsProject/wiki/Style-Guide)
 [Mechanics Overview](https://github.com/necronwarrior/AlgorithmsProject/wiki/Mechanics-Overview)
