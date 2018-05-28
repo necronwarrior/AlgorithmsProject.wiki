@@ -10,3 +10,5 @@
 1. [BP_TaskList](https://github.com/necronwarrior/AlgorithmsProject/wiki/BP_TaskList)
 2. [BP_TaskListWidget](https://github.com/necronwarrior/AlgorithmsProject/wiki/BP_TaskListWidget)
 3. [BP_ObjectWithTaskList](https://github.com/necronwarrior/AlgorithmsProject/wiki/BP_ObjectWithTaskList)
+
+##[Plugins and Tools](https://github.com/necronwarrior/AlgorithmsProject/wiki/Plugins-And-Tools)
