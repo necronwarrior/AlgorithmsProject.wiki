@@ -5,8 +5,12 @@
 
 2.	Right click in any empty space and select Miscellaneous > Data Table under Create Advanced Asset
   
+![](https://i.imgur.com/h3HMhTc.png)
+
 3.	Select Dialogue Structure when asked to pick a structure.
- 
+
+![](https://i.imgur.com/4cQZtIl.png)
+
 4.	You can then edit the newly created asset.
 
 ## Editing a Dialogue asset

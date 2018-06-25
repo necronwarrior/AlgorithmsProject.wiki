@@ -14,4 +14,6 @@
 
 ### [Using NPCs](https://github.com/necronwarrior/AlgorithmsProject/wiki/Using-NPCs)
 
+### [Using Dialogue](https://github.com/necronwarrior/AlgorithmsProject/wiki/Using-Dialogue)
+
 ## [Plugins and Tools](https://github.com/necronwarrior/AlgorithmsProject/wiki/Plugins-And-Tools)
