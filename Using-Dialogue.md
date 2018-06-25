@@ -29,6 +29,10 @@ The line of dialogue that is shown when the system reaches this line. The size o
 The choices shown after this dialogue has finished. Will be left unused if OnEndGoTo is not set to ChoiceMenu
 ### Variable Set
 For use with controllable NPCs. Set the given variable to the given value when this line is run. 
+### On End Go To
+What to move onto when a line of dialogue is finished. Putting the line number will move to that line.
+EndDialogue will end the current dialogue, ShowChoices will open a choice menu with the linked choices provided.
+When a choice is selected from the menu, the dialogue will continue based on the OnEndGoTo value of the choice.
 ### Sound Event
 The wwise event to be called when this line of dialogue is played. Reliant on the wwise implementation for any functionality.
 ### Time Length
